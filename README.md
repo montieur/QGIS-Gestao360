@@ -18,7 +18,7 @@ Ferramenta avançada de auditoria e processamento de dados de imagens 360º (Str
 
 * **Algoritmo de Quilometragem Líquida:** Calcula a extensão útil mapeada, descontando sobreposições e paradas.
 * **Workstation Interativa:** Painel lateral (DockWidget) integrado à interface do QGIS.
-* **Controle por Grid Persistente:** Geração de grids de 250m² salvos em GeoPackage (`.gpkg`) para controle de progresso (Check/Uncheck).
+* **Controle por Grid Persistente:** Geração de grids de 250 × 250 m salvos em GeoPackage (`.gpkg`) para controle de progresso (Check/Uncheck).
 * **Sistema Anti-Crash:** Validação prévia de geometria e CRS para evitar travamentos em grandes datasets.
 * **Edição em Lote:** Filtros inteligentes por ID para remoção rápida de redundâncias (ex: paradas em semáforos).
 * **Cache e Recuperação:** Sistema de memória e atalho (**F12**) para recuperação rápida da sessão de trabalho.
